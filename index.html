@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cuts by Cesar | Oak Cliff's Finest Barber</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Open Sans', sans-serif; color: #1a1a1a; }
+
+  .demo-banner {
+    background: #b8860b;
+    color: #fff;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .demo-banner a { color: #fff; text-decoration: underline; }
+
+  nav {
+    background: #111;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo { font-family: 'Oswald', sans-serif; font-size: 28px; color: #d4a017; letter-spacing: 2px; }
+  .nav-links a { color: #ccc; text-decoration: none; margin-left: 24px; font-size: 14px; letter-spacing: 1px; text-transform: uppercase; }
+  .nav-links a:hover { color: #d4a017; }
+
+  .hero {
+    background: linear-gradient(135deg, #111 60%, #2a2a2a 100%);
+    color: #fff;
+    padding: 100px 40px;
+    text-align: center;
+  }
+  .hero h1 { font-family: 'Oswald', sans-serif; font-size: 60px; color: #d4a017; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 16px; }
+  .hero p { font-size: 20px; color: #bbb; margin-bottom: 32px; max-width: 600px; margin-left: auto; margin-right: auto; }
+  .hero-sub { font-size: 14px; color: #888; margin-bottom: 40px; letter-spacing: 1px; }
+  .cta-btn {
+    background: #d4a017;
+    color: #111;
+    padding: 14px 36px;
+    border: none;
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: 600;
+  }
+  .cta-btn:hover { background: #b8860b; }
+
+  .services {
+    background: #f5f0e8;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .services h2 { font-family: 'Oswald', sans-serif; font-size: 40px; color: #111; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; }
+  .section-line { width: 60px; height: 3px; background: #d4a017; margin: 0 auto 48px; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; max-width: 900px; margin: 0 auto; }
+  .service-card { background: #fff; padding: 32px 24px; border-top: 4px solid #d4a017; text-align: center; }
+  .service-icon { font-size: 36px; margin-bottom: 12px; }
+  .service-card h3 { font-family: 'Oswald', sans-serif; font-size: 20px; margin-bottom: 8px; color: #111; text-transform: uppercase; }
+  .service-card p { font-size: 14px; color: #666; }
+
+  .about {
+    background: #111;
+    color: #fff;
+    padding: 80px 40px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .about-text { flex: 1; }
+  .about-text h2 { font-family: 'Oswald', sans-serif; font-size: 38px; color: #d4a017; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; }
+  .about-text p { font-size: 16px; color: #ccc; line-height: 1.8; margin-bottom: 16px; }
+  .about-badge { background: #d4a017; color: #111; font-family: 'Oswald', sans-serif; font-size: 18px; font-weight: 700; padding: 12px 24px; display: inline-block; letter-spacing: 1px; }
+
+  .contact {
+    background: #1a1a1a;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .contact h2 { font-family: 'Oswald', sans-serif; font-size: 40px; color: #d4a017; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; }
+  .contact-line { width: 60px; height: 3px; background: #d4a017; margin: 0 auto 40px; }
+  .contact-info { display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; margin-bottom: 40px; }
+  .contact-item { color: #ccc; font-size: 16px; }
+  .contact-item strong { display: block; color: #d4a017; font-family: 'Oswald', sans-serif; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
+  .contact-btn { background: #d4a017; color: #111; padding: 14px 36px; font-family: 'Oswald', sans-serif; font-size: 18px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; display: inline-block; font-weight: 600; }
+
+  footer {
+    background: #000;
+    color: #555;
+    text-align: center;
+    padding: 24px;
+    font-size: 13px;
+  }
+
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 38px; }
+    .about { flex-direction: column; }
+    .contact-info { flex-direction: column; gap: 24px; }
+    nav { flex-direction: column; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">
+  ✂️ WEBSITE PREVIEW — Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a> to claim this site
+</div>
+
+<nav>
+  <div class="logo">CUTS BY CESAR</div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Book Now</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <p class="hero-sub">⭐ OAK CLIFF'S PREMIER BARBERSHOP ⭐</p>
+    <h1>Cuts by Cesar</h1>
+    <p>Sharp fades. Clean lines. Old-school craft with a modern touch — right here in the heart of Oak Cliff, Dallas.</p>
+    <a href="#contact" class="cta-btn">Book Your Cut</a>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2>Our Services</h2>
+  <div class="section-line"></div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">💈</div>
+      <h3>Fades & Tapers</h3>
+      <p>Low, mid, and high fades finished to perfection every time.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🧔</div>
+      <h3>Beard Trim & Line-Up</h3>
+      <p>Crisp edges and full beard sculpting to frame your face right.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">👦</div>
+      <h3>Kids' Cuts</h3>
+      <p>Patient, skilled cuts for the little ones. They'll love the chair.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🪒</div>
+      <h3>Hot Towel Shave</h3>
+      <p>The classic straight razor experience with premium products.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✨</div>
+      <h3>Full Groom Package</h3>
+      <p>Cut + beard + eyebrow cleanup — head-to-toe fresh.</p>
+    </div>
+  </div>
+</section>
+
+<div style="background:#111; padding: 60px 40px;">
+<div class="about" id="about">
+  <div class="about-text">
+    <h2>Meet Cesar</h2>
+    <p>Born and raised in Oak Cliff, Cesar has been behind the chair for over 12 years. He started cutting in his mom's kitchen at 16, and today his shop is a neighborhood institution — the kind of place where regulars bring their sons, and those sons bring theirs.</p>
+    <p>Cesar believes a great haircut is more than a service — it's a confidence boost, a tradition, and a little piece of home. Every cut gets his full attention, no matter what.</p>
+    <div class="about-badge">12+ Years in the Game</div>
+  </div>
+</div>
+</div>
+
+<section class="contact" id="contact">
+  <h2>Get in Touch</h2>
+  <div class="contact-line"></div>
+  <div class="contact-info">
+    <div class="contact-item">
+      <strong>Phone</strong>
+      (214) 555-0173
+    </div>
+    <div class="contact-item">
+      <strong>Email</strong>
+      cesarcutz214@gmail.com
+    </div>
+    <div class="contact-item">
+      <strong>Location</strong>
+      Oak Cliff, Dallas, TX 75208
+    </div>
+    <div class="contact-item">
+      <strong>Hours</strong>
+      Tue–Sat: 9am – 7pm
+    </div>
+  </div>
+  <a href="tel:2145550173" class="contact-btn">Call to Book</a>
+</section>
+
+<footer>
+  &copy; 2026 Cuts by Cesar · Oak Cliff, Dallas, TX · cesarcutz214@gmail.com
+</footer>
+
+</body>
+</html>
